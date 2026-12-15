@@ -258,6 +258,8 @@ a { color: inherit; }
 .era__photo { margin: 0; position: relative; transform: rotate(2deg); transition: transform .8s var(--ease-out); }
 .era__photo:hover { transform: rotate(0deg) scale(1.02); }
 .era__photo > img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 6px; box-shadow: 0 0 0 8px var(--ink), 0 40px 80px -20px #000; }
+.era--portrait .era__photo { width: min(100%, 380px); justify-self: center; }
+.era--portrait .era__photo > img { aspect-ratio: 3 / 4; object-position: 50% 20%; }
 .era__photo figcaption { margin-top: 1.4rem; font-family: var(--display); font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-dim); }
 .era__photo.is-pending .pending { aspect-ratio: 16 / 10; border-radius: 6px; box-shadow: 0 0 0 8px color-mix(in srgb, var(--ink) 30%, transparent); }
 

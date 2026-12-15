@@ -127,6 +127,7 @@
     const fig = $(".era__photo", node);
     if (era.photo) {
       node.classList.add("era--photo");
+      if (era.photo.orientation === "portrait") node.classList.add("era--portrait");
       if (era.photo.pending) {
         fig.classList.add("is-pending");
         fig.innerHTML = `<div class="pending"><img src="/assets/img/emblem.svg" alt=""><span>Photo pending</span></div>`;

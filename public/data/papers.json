@@ -14,7 +14,12 @@
         "accent": "#ff5a4a",
         "ink": "#fff3ec"
       },
-      "photo": null,
+      "photo": {
+        "src": "/assets/img/eras/kcl-graduation.webp",
+        "alt": "Cameron in King's College London graduation robes with a gold hood, on the South Bank by the Thames",
+        "caption": "Graduation, King's College London",
+        "orientation": "portrait"
+      },
       "aside": "Every essay here was written without any AI, including all the LaTeX formatting and the Python-drawn graphs: completely manual. The website you're reading them on is the only AI-generated thing here.",
       "asideIcon": "✎"
     },
@@ -410,7 +415,7 @@
       "title": "SDI - Strategic Defense Initiative",
       "kind": "Hackathon prototype",
       "when": "2018 – 2019",
-      "status": "Probably permanently lost",
+      "status": "Unbuilt - unknown if source code is complete",
       "lost": true,
       "summary": "A 16-player, Reagan-themed 2D fighter: four spaceships on a single screen, controlled from players' mobile phones. Each person took one role on their ship: guns, directional shields, engines or steering.",
       "tags": [
