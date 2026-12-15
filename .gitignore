@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+*.log
+.env
+__pycache__/
+
+# Game builds live on the GitHub Release (games-v1), not in the repo
+public/builds/

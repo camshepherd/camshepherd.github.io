@@ -1,0 +1,438 @@
+{
+  "eras": [
+    {
+      "id": "kcl",
+      "order": "III",
+      "institution": "King's College London",
+      "short": "KCL",
+      "degree": "MA Politics and Contemporary History",
+      "years": "2023 – 2025",
+      "blurb": "Studied part-time while working full-time in the City of London as a Lead Data Engineer. Party politics, devolution, referendums, Number 10, climate and the making of British government.",
+      "theme": {
+        "bg": "#7a1016",
+        "bgDeep": "#3d060b",
+        "accent": "#ff5a4a",
+        "ink": "#fff3ec"
+      },
+      "photo": null,
+      "aside": "Every essay here was written without any AI, including all the LaTeX formatting and the Python-drawn graphs: completely manual. The website you're reading them on is the only AI-generated thing here.",
+      "asideIcon": "✎"
+    },
+    {
+      "id": "soton",
+      "order": "II",
+      "institution": "University of Southampton",
+      "short": "Southampton",
+      "degree": "MSc Computer Science",
+      "years": "2018 – 2019",
+      "blurb": "A postgraduate year in Electronics and Computer Science. Mostly it resulted in games, made with a partner for a Game Development module or with a team at 48-hour hackathons. It ended with a dissertation on simulating cellular automata on massively parallel hardware.",
+      "theme": {
+        "bg": "#5e0b1a",
+        "bgDeep": "#2a040b",
+        "accent": "#ff7a6b",
+        "ink": "#fff0ee"
+      },
+      "photo": {
+        "src": "/assets/img/eras/southampton-graduation.webp",
+        "alt": "Cameron in graduation gown and mortarboard beside a Christmas tree lit up in blue at the University of Southampton",
+        "caption": "Graduation, University of Southampton"
+      }
+    },
+    {
+      "id": "durham",
+      "order": "I",
+      "institution": "Durham University",
+      "short": "Durham",
+      "degree": "BSc Computer Science",
+      "years": "2018",
+      "blurb": "Where it started: an undergraduate final project taking Conway's Game of Life into three dimensions with C++17 and OpenGL.",
+      "theme": {
+        "bg": "#68246d",
+        "bgDeep": "#2c0b30",
+        "accent": "#e3a6ff",
+        "ink": "#fbf1ff"
+      },
+      "photo": {
+        "src": "/assets/img/eras/durham-graduation.webp",
+        "alt": "Cameron in Durham graduation robes with a fur-trimmed hood, by the river in summer",
+        "caption": "Graduation, Durham University"
+      },
+      "aside": "I also wrote and recorded various songs at Durham with my band, Gecko, where I played guitar. The only thing left from the album is its cover, shown here: the recordings vanished when the drummer left for Germany. Below is a sample from a band session, and more songs may be uploaded here at a later date.",
+      "asideImage": {
+        "src": "/assets/img/eras/gecko-album.webp",
+        "alt": "Gecko album artwork: an inked gecko curled into a G, with the line 'inspired memes for emotionally complex teens' and a gold 'Great Job' star",
+        "caption": "Gecko · the unreleased album"
+      },
+      "asideIcon": "♫",
+      "asideAudio": {
+        "src": "/media/gecko-breathe.mp3",
+        "title": "Breathe",
+        "subtitle": "Gecko · band session sample",
+        "duration": "3:23"
+      }
+    }
+  ],
+  "papers": [
+    {
+      "id": "hampshire-combined-authority-dissertation-2025",
+      "era": "kcl",
+      "kind": "Master's Dissertation",
+      "title": "Hampshire and the Failure to Form a Combined Authority (2014–2017)",
+      "date": "August 2025",
+      "year": 2025,
+      "module": "MA Politics and Contemporary History",
+      "pages": 120,
+      "size": "4.6 MB",
+      "featured": true,
+      "summary": "Why did Hampshire never get a devolution deal when Greater Manchester did? Drawing on interviews, Freedom of Information requests and council records, this dissertation reconstructs three years of negotiation between Whitehall, the county and the Solent cities. It argues the deal died on four red lines that no one could break: splitting the county, an elected metro-mayor, Hampshire's urban–rural divide, and a two-tier council system in which neither tier could compel the other.",
+      "tags": [
+        "Devolution",
+        "Local government",
+        "Archival research"
+      ]
+    },
+    {
+      "id": "power-of-prime-ministers-1945-2025",
+      "era": "kcl",
+      "kind": "Essay",
+      "title": "How has the Power of Prime Ministers Changed between 1945 and 2025?",
+      "date": "2025",
+      "year": 2025,
+      "module": "No 10, the Cabinet, and UK central government (7SSPN227)",
+      "pages": 20,
+      "size": "0.5 MB",
+      "summary": "Separates the power of the person from the power of the office, then works through the Prime Minister's dealings with Cabinet and the Civil Service from Attlee to Starmer. The conclusion: the office has not really grown or shrunk. Wilson and Cameron, Attlee and May are brought down by the same pressures, because a Prime Minister's power still rests on the consent of Cabinet, Parliament and Whitehall.",
+      "tags": [
+        "Prime Ministers",
+        "Cabinet",
+        "Civil Service"
+      ]
+    },
+    {
+      "id": "devolution-and-british-decline-2025",
+      "era": "kcl",
+      "kind": "Essay",
+      "title": "Is Devolution a Product of British Decline?",
+      "date": "January 2025",
+      "year": 2025,
+      "module": "Democracy in the United Kingdom (7SSPN220)",
+      "pages": 23,
+      "size": "0.5 MB",
+      "summary": "Traces the devolution settlements of 1998 back through nationalism, post-imperial identity and economic change. It argues that what the other nations push against is less England than an English-made class system and economic order, and that devolution followed from the end of an overarching imperial idea of Britishness more than from any real loss of national wealth.",
+      "tags": [
+        "Devolution",
+        "Nationalism",
+        "Empire"
+      ]
+    },
+    {
+      "id": "extreme-weather-climate-concern-2024",
+      "era": "kcl",
+      "kind": "Essay",
+      "title": "Under what Conditions does Personal Experience of Extreme Weather Increase Climate Change Concern?",
+      "date": "December 2024",
+      "year": 2024,
+      "module": "The Political Effects of Climate Change (7SSPN130)",
+      "pages": 18,
+      "size": "0.5 MB",
+      "summary": "Living through a flood or heatwave can raise concern about climate change, but not automatically. The essay identifies five filters that decide whether it does: direct versus indirect exposure, social norms, media framing, religious belief and political ideology. It also notes how thin the evidence is outside the US and Western Europe.",
+      "tags": [
+        "Climate",
+        "Public opinion",
+        "Political psychology"
+      ]
+    },
+    {
+      "id": "impact-of-referendums-uk-2024",
+      "era": "kcl",
+      "kind": "Essay",
+      "title": "What has the impact been of the use of referendums in the UK?",
+      "date": "April 2024",
+      "year": 2024,
+      "module": "The Evolution of British Government Since 1945 (7SSPN218)",
+      "pages": 18,
+      "size": "0.4 MB",
+      "summary": "From the 1975 Common Market vote to Brexit, by way of AV and the devolution polls. Beyond their direct outcomes, referendums have quietly changed the constitution: they are now accepted as a way to settle questions the parties cannot, as binding without any turnout threshold, and as carrying more authority than Parliament itself.",
+      "tags": [
+        "Constitution",
+        "Brexit",
+        "Direct democracy"
+      ]
+    },
+    {
+      "id": "ukip-and-bnp-relative-success-2024",
+      "era": "kcl",
+      "kind": "Essay",
+      "title": "What were the reasons for the relative successes of UKIP and the BNP?",
+      "date": "April 2024",
+      "year": 2024,
+      "module": "From Blair to Brexit: Britain since 1997 (7SSPN038)",
+      "pages": 19,
+      "size": "0.5 MB",
+      "summary": "Both parties courted the same 'left-behind' voters, faced weak mainstream rivals and leaned heavily on a respectable leader. The difference was the company they kept: the EDL and Britain First stood further out on the fringe, which let UKIP look moderate by comparison. The BNP had no such cover.",
+      "tags": [
+        "Party politics",
+        "Populism",
+        "The Right"
+      ]
+    },
+    {
+      "id": "ukip-vs-sdp-2024",
+      "era": "kcl",
+      "kind": "Essay",
+      "title": "How much of an impact did UKIP have on British politics compared to the SDP?",
+      "date": "January 2024",
+      "year": 2024,
+      "module": "British Political History Since 1945 (7SSPN223)",
+      "pages": 17,
+      "size": "0.4 MB",
+      "summary": "Measures insurgent parties by whether the big two adopted their manifesto pledges, rather than by seats won. By that test UKIP succeeded: it got Brexit and pushed both main parties' language on immigration. The SDP brought few distinct policies, and its main legacy was reviving the Liberals as the Liberal Democrats.",
+      "tags": [
+        "Party politics",
+        "SDP",
+        "UKIP"
+      ]
+    },
+    {
+      "id": "implementing-cellular-automata-msc-2019",
+      "era": "soton",
+      "kind": "MSc Dissertation",
+      "title": "Implementing Cellular Automata",
+      "date": "August 2019",
+      "year": 2019,
+      "module": "Supervised by Dr Nicolas Green · MSc Computer Science",
+      "pages": 43,
+      "size": "1.2 MB",
+      "featured": true,
+      "summary": "Builds CellularAutomata, a modular, tested library for simulating generic 2D cellular automata on multi-core CPUs and GPUs, then benchmarks how to run them. GPUs gave speed-ups of more than 12× over sequential CPU code, against about 4× from multithreading. That performance comes at a cost, though: more development time, and sensitivity to how data is laid out and to cache misses.",
+      "tags": [
+        "GPU",
+        "Parallelism",
+        "Simulation",
+        "C++"
+      ],
+      "note": "Written over three months on a grand total of one and a half cups of decaf coffee: the first time I'd managed that, or any multi-month clean period, since primary school."
+    },
+    {
+      "id": "game-of-life-3d-bsc-2018",
+      "era": "durham",
+      "kind": "BSc Final Project",
+      "title": "Visualisation of Conway's Game of Life in Three Dimensions",
+      "date": "May 2018",
+      "year": 2018,
+      "module": "Supervised by Professor Matthew Johnson · BSc Computer Science",
+      "pages": 26,
+      "size": "3.2 MB",
+      "featured": true,
+      "summary": "Generalises Conway's rules to three dimensions and builds an interactive program, in C++17 with OpenGL, SFML and TGUI, for setting up, running and exploring 3D cellular automata. It produced a strong graphical representation, an intuitive interface and a modular, well-documented architecture, with performance left as the main thing to improve.",
+      "tags": [
+        "OpenGL",
+        "C++17",
+        "Visualisation",
+        "HCI"
+      ]
+    }
+  ],
+  "gamesIntro": {
+    "soton": {
+      "title": "Games & prototypes",
+      "text": "Most of my time at Southampton went into games. Three were made with a partner for the Game Development module, and the rest were built with other team members at 48-hour hackathons. On every one I took the lead on the art, whether 2D sprites or 3D objects modelled in Blender. Ship Shooter, Girl and The Terrible Dungeon of the Evil Malius Hux are playable now; builds of the rest will appear here soon."
+    }
+  },
+  "games": [
+    {
+      "id": "ship-shooter",
+      "era": "soton",
+      "title": "Ship Shooter: The Kraken Invasion",
+      "kind": "Unity game",
+      "when": "2019",
+      "context": "Game Design and Development (COMP3218)",
+      "featured": true,
+      "status": "Playable now",
+      "summary": "A top-down 2.5D sailing shooter. You play the captain, navigating perilous seas with gradual controls and only your side-mounted cannon to protect you from increasingly mobile foes.",
+      "play": "/play/ship-shooter/",
+      "downloads": [
+        {
+          "label": "Windows",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/ship-shooter-windows.zip",
+          "size": "44 MB"
+        },
+        {
+          "label": "macOS",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/ship-shooter-macos.zip",
+          "size": "63 MB"
+        },
+        {
+          "label": "Linux",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/ship-shooter-linux.zip",
+          "size": "48 MB"
+        }
+      ],
+      "tags": [
+        "Unity",
+        "2.5D",
+        "Top-down shooter"
+      ],
+      "web": {
+        "size": "26 MB"
+      },
+      "image": "/assets/img/games/ship-shooter.webp",
+      "credit": "Made with a partner for the Game Development module",
+      "source": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/camshepherd/Ship-Shooter"
+        }
+      ]
+    },
+    {
+      "id": "girl",
+      "era": "soton",
+      "title": "Girl - A Tale of Seven Brothers - A Story of Sacrifice",
+      "kind": "Unity game",
+      "when": "2019",
+      "status": "Playable now",
+      "summary": "A 2D narrative platformer based on Seven Ravens, a traditional and fairly niche folk tale. You play as the protagonist trying to save her brother, racing the clock through a series of levels.",
+      "tags": [
+        "Unity",
+        "2D platformer",
+        "Narrative"
+      ],
+      "context": "Game Design and Development (COMP3218)",
+      "play": "/play/girl/",
+      "fullTitle": "Girl - A Tale of Seven Brothers - A Story of Sacrifice",
+      "web": {
+        "size": "28 MB"
+      },
+      "downloads": [
+        {
+          "label": "macOS",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/girl-macos.zip",
+          "size": "71 MB"
+        },
+        {
+          "label": "Linux",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/girl-linux.zip",
+          "size": "54 MB"
+        }
+      ],
+      "image": "/assets/img/games/girl.webp",
+      "credit": "Made with a partner for the Game Development module",
+      "source": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/camshepherd/Girl--A-Tale-of-Seven-Brothers---A-Story-of-Sacrifice"
+        }
+      ]
+    },
+    {
+      "id": "terrible-dungeon-malius-hux",
+      "era": "soton",
+      "title": "The Terrible Dungeon of the Evil Malius Hux",
+      "kind": "Unity game",
+      "when": "2019",
+      "status": "Playable now",
+      "summary": "A colour-changing, procedurally generated bullet-storm dungeon crawler.",
+      "tags": [
+        "Unity",
+        "Procedural",
+        "Bullet hell"
+      ],
+      "context": "Game Design and Development (COMP3218)",
+      "play": "/play/malius-hux/",
+      "web": {
+        "size": "16 MB"
+      },
+      "downloads": [
+        {
+          "label": "macOS",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/malius-hux-macos.zip",
+          "size": "58 MB"
+        },
+        {
+          "label": "Linux",
+          "href": "https://github.com/camshepherd/camshepherd.github.io/releases/download/games-v1/malius-hux-linux.zip",
+          "size": "42 MB"
+        }
+      ],
+      "webId": "malius-hux",
+      "image": "/assets/img/games/malius-hux.webp",
+      "credit": "Made with a partner for the Game Development module",
+      "source": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/camshepherd/The-Terrible-Dungeon-of-the-Evil-Malius-Hux"
+        }
+      ]
+    },
+    {
+      "id": "pingu-dingu",
+      "era": "soton",
+      "title": "Pingu Dingu",
+      "kind": "Hackathon prototype",
+      "when": "2018 – 2019",
+      "status": "Build coming soon",
+      "summary": "A penguin runs around on icebergs, dodging sharks, hoping to rebuild his house and get a wife.",
+      "tags": [
+        "Arcade"
+      ],
+      "credit": "Made with a team during a 48-hour hackathon",
+      "source": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/TeamGarbo/PinguDingu"
+        }
+      ]
+    },
+    {
+      "id": "even-robots-can-panic",
+      "era": "soton",
+      "title": "Even Robots Can Panic",
+      "kind": "Hackathon prototype",
+      "when": "2018 – 2019",
+      "status": "Build coming soon",
+      "summary": "A two-player co-op fix-'em-up. Run around a lost spaceship, patching it up as asteroid impacts keep knocking it apart.",
+      "tags": [
+        "Co-op",
+        "Two players"
+      ],
+      "credit": "Made with a team during a 48-hour hackathon",
+      "source": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/camshepherd/Even-Robots-Can-Panic"
+        }
+      ]
+    },
+    {
+      "id": "sdi",
+      "era": "soton",
+      "title": "SDI - Strategic Defense Initiative",
+      "kind": "Hackathon prototype",
+      "when": "2018 – 2019",
+      "status": "Probably permanently lost",
+      "lost": true,
+      "summary": "A 16-player, Reagan-themed 2D fighter: four spaceships on a single screen, controlled from players' mobile phones. Each person took one role on their ship: guns, directional shields, engines or steering.",
+      "tags": [
+        "16 players",
+        "Phone controllers"
+      ],
+      "image": "/assets/img/games/sdi.webp",
+      "credit": "Made with a team during a 48-hour hackathon",
+      "source": [
+        {
+          "label": "Server",
+          "href": "https://github.com/dysfunctionals/sdi-server"
+        },
+        {
+          "label": "Client",
+          "href": "https://github.com/dysfunctionals/sdi-client"
+        },
+        {
+          "label": "Display",
+          "href": "https://github.com/dysfunctionals/sdi-display"
+        }
+      ]
+    }
+  ]
+}

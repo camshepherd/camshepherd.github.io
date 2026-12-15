@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cameron Shepherd · Writings, Dissertations, Games &amp; Music</title>
+  <meta name="description" content="Essays, dissertations, games and music by Cameron Shepherd: King's College London (MA Politics and Contemporary History), University of Southampton (MSc Computer Science) and Durham University (BSc Computer Science).">
+  <meta name="theme-color" content="#0d0a0b">
+  <link rel="canonical" href="https://camshepherd.com/">
+
+  <!-- Icons: generated from the hand-drawn emblem (see /source and README) -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Social cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cameron Shepherd · Writings & Dissertations">
+  <meta property="og:description" content="Essays and dissertations from King's College London, Southampton and Durham, 2018–2025.">
+  <meta property="og:image" content="https://camshepherd.com/assets/img/og-card.jpg">
+  <meta property="og:url" content="https://camshepherd.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="preload" href="/data/papers.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body data-era="none">
+  <a class="skip" href="#discography">Skip to the writings</a>
+
+  <!-- Film grain + colour wash layers -->
+  <div class="wash" aria-hidden="true"></div>
+  <svg class="grain" aria-hidden="true"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#noise)"/></svg>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <img src="/assets/img/emblem.svg" alt="" width="34" height="34">
+      <span>Cameron Shepherd</span>
+    </a>
+    <nav class="eras-nav" aria-label="University periods">
+      <a href="#era-kcl" data-goto="kcl">KCL</a>
+      <a href="#era-soton" data-goto="soton" aria-label="Southampton"><span class="full">Southampton</span><span class="short" aria-hidden="true">Soton</span></a>
+      <a href="#era-durham" data-goto="durham">Durham</a>
+    </nav>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <img class="hero__stamp" src="/assets/img/emblem-rough.svg" alt="" aria-hidden="true">
+
+      <div class="hero__text">
+        <p class="eyebrow reveal">Writings · Dissertations · Games · Music · 2018 — 2025</p>
+        <h1 class="hero__name" aria-label="Cameron Shepherd">
+          <span class="line" data-split>Cameron</span>
+          <span class="line line--outline" data-split>Shepherd</span>
+        </h1>
+        <div class="hero__lede reveal">
+          <!-- EDIT: your intro -->
+          <p>I'm a Lead Data Engineer in the finance space. I've worked in the private sector, at times reaching into the
+          public sector, and ended up in the City of London (while living in Winchester), working from cloud hosting and
+          management all the way up to web apps and AI agents.</p>
+          <p>This site isn't about the day job. It's for the things I make myself, which so far has mostly meant
+          university work: Game Development and Political History. Every piece can be read in the browser or downloaded.</p>
+        </div>
+        <div class="hero__stats reveal" id="stats" aria-live="polite"></div>
+      </div>
+
+      <figure class="hero__portrait reveal">
+        <svg class="ring" viewBox="0 0 300 300" aria-hidden="true">
+          <defs><path id="circle" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs>
+          <text><textPath href="#circle">CAMERON SHEPHERD ✦ MA ✦ MSc ✦ BSc ✦ KING'S ✦ SOUTHAMPTON ✦ DURHAM ✦</textPath></text>
+        </svg>
+        <picture>
+          <source srcset="/assets/img/headshot-640.webp 640w, /assets/img/headshot-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 420px" type="image/webp">
+          <img src="/assets/img/headshot-640.jpg" alt="Portrait of Cameron Shepherd" width="640" height="640">
+        </picture>
+        <img class="hero__badge" src="/assets/img/emblem.svg" alt="Cameron Shepherd emblem" width="96" height="96">
+      </figure>
+
+      <a class="scroll-cue" href="#discography" aria-label="Scroll to the writings"><span></span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Essays ✦ Dissertations ✦ Games ✦ Music ✦ King's College London ✦ University of Southampton ✦ Durham University ✦ 2018 — 2025 ✦&nbsp;</span>
+        <span>Essays ✦ Dissertations ✦ Games ✦ Music ✦ King's College London ✦ University of Southampton ✦ Durham University ✦ 2018 — 2025 ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ DISCOGRAPHY (filled by main.js as you scroll) ============ -->
+    <div id="discography" class="discography" aria-live="polite"></div>
+
+    <div class="loader" id="loader" role="status">
+      <img src="/assets/img/emblem.svg" alt="" width="56" height="56">
+      <span>Loading more writing…</span>
+    </div>
+
+    <noscript>
+      <section class="noscript">
+        <h2>All writings</h2>
+        <ul>
+          <li><a href="/papers/hampshire-combined-authority-dissertation-2025.pdf">KCL · 2025 · Hampshire and the Failure to Form a Combined Authority (2014–2017)</a></li>
+          <li><a href="/papers/power-of-prime-ministers-1945-2025.pdf">KCL · 2025 · How has the Power of Prime Ministers Changed between 1945 and 2025?</a></li>
+          <li><a href="/papers/devolution-and-british-decline-2025.pdf">KCL · 2025 · Is Devolution a Product of British Decline?</a></li>
+          <li><a href="/papers/extreme-weather-climate-concern-2024.pdf">KCL · 2024 · Personal Experience of Extreme Weather and Climate Change Concern</a></li>
+          <li><a href="/papers/impact-of-referendums-uk-2024.pdf">KCL · 2024 · What has the impact been of the use of referendums in the UK?</a></li>
+          <li><a href="/papers/ukip-and-bnp-relative-success-2024.pdf">KCL · 2024 · The relative successes of UKIP and the BNP</a></li>
+          <li><a href="/papers/ukip-vs-sdp-2024.pdf">KCL · 2024 · UKIP compared to the SDP</a></li>
+          <li><a href="/papers/implementing-cellular-automata-msc-2019.pdf">Southampton · 2019 · Implementing Cellular Automata</a></li>
+          <li><a href="/play/ship-shooter/">Southampton · 2019 · Ship Shooter: The Kraken Invasion (play in browser)</a></li>
+          <li><a href="/papers/game-of-life-3d-bsc-2018.pdf">Durham · 2018 · Visualisation of Conway's Game of Life in Three Dimensions</a></li>
+        </ul>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="footer" id="footer">
+    <img class="footer__emblem" src="/assets/img/emblem.svg" alt="" width="120" height="120">
+    <p class="footer__name">Cameron Shepherd</p>
+    <p class="footer__meta">MA · MSc · BSc &nbsp;/&nbsp; camshepherd.com &nbsp;/&nbsp; © <span id="year"></span></p>
+    <a class="footer__top" href="#top">Back to the top ↑</a>
+  </footer>
+
+  <!-- In-page PDF reader -->
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer__bar">
+      <p class="viewer__title" id="viewer-title"></p>
+      <div class="viewer__actions">
+        <a class="btn btn--ghost" id="viewer-newtab" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <a class="btn" id="viewer-download" download>Download ↓</a>
+        <button class="viewer__close" id="viewer-close" aria-label="Close reader">✕</button>
+      </div>
+    </div>
+    <iframe id="viewer-frame" title="PDF reader"></iframe>
+  </dialog>
+
+  <template id="tpl-era">
+    <section class="era">
+      <div class="era__ghost" aria-hidden="true"></div>
+      <div class="era__top">
+        <header class="era__head">
+          <p class="era__order"></p>
+          <h2 class="era__inst"></h2>
+          <p class="era__degree"></p>
+          <p class="era__blurb"></p>
+        </header>
+        <figure class="era__photo"></figure>
+      </div>
+      <div class="era__grid"></div>
+    </section>
+  </template>
+
+  <template id="tpl-card">
+    <article class="card">
+      <div class="sleeve">
+        <div class="disc" aria-hidden="true"><img src="/assets/img/emblem.svg" alt=""></div>
+        <button class="cover" type="button">
+          <img loading="lazy" decoding="async" alt="" width="720" height="932">
+          <span class="cover__year"></span>
+        </button>
+      </div>
+      <div class="card__body">
+        <p class="card__kicker"></p>
+        <h3 class="card__title"></h3>
+        <p class="card__module"></p>
+        <p class="card__summary"></p>
+        <p class="card__note"></p>
+        <ul class="card__tags"></ul>
+        <div class="card__actions">
+          <a class="btn btn--read" target="_blank" rel="noopener">Read now</a>
+          <a class="btn btn--ghost btn--dl" download>Download PDF</a>
+        </div>
+      </div>
+    </article>
+  </template>
+  <template id="tpl-game">
+    <article class="card game">
+      <div class="game__media"></div>
+      <div class="card__body">
+        <p class="game__status"></p>
+        <p class="card__kicker"></p>
+        <h3 class="card__title"></h3>
+        <p class="card__module game__credit"></p>
+        <p class="card__summary"></p>
+        <ul class="card__tags"></ul>
+        <div class="card__actions"></div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

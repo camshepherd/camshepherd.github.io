@@ -1,0 +1,8 @@
+{
+  "name": "camshepherd-site",
+  "private": true,
+  "description": "Static site for camshepherd.com: essays, dissertations, games and music",
+  "scripts": {
+    "start": "npx --yes serve@14 public -l 8080"
+  }
+}
