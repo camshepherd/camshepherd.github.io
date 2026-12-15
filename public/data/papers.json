@@ -387,7 +387,8 @@
           "label": "Source on GitHub",
           "href": "https://github.com/TeamGarbo/PinguDingu"
         }
-      ]
+      ],
+      "image": "/assets/img/games/pingu-dingu.webp"
     },
     {
       "id": "even-robots-can-panic",
@@ -407,7 +408,8 @@
           "label": "Source on GitHub",
           "href": "https://github.com/camshepherd/Even-Robots-Can-Panic"
         }
-      ]
+      ],
+      "image": "/assets/img/games/even-robots-can-panic.webp"
     },
     {
       "id": "sdi",
